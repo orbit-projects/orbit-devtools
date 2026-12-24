@@ -4,6 +4,7 @@ Notable user-facing changes are recorded here.
 
 ## Unreleased
 
+- Document local workspace installation because Core and DevTools are not available on public PyPI.
 - Add an optional lifecycle-managed watcher for one TOML-backed configuration section, with
   bounded file reads, off-event-loop parsing, and updates submitted through Core's atomic reload
   and observer path.

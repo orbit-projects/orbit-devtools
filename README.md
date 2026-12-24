@@ -4,8 +4,10 @@
 included utility watches one TOML-backed extension-configuration section and submits validated
 updates through Core's configuration contract.
 
+From the Orbit workspace root, install Core and DevTools with:
+
 ```bash
-pip install orbit-core orbit-devtools
+python -m pip install -e ./orbit-core -e ./orbit-devtools
 ```
 
 ```python

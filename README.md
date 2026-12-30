@@ -4,11 +4,7 @@
 included utility watches one TOML-backed extension-configuration section and submits validated
 updates through Core's configuration contract.
 
-From the Orbit workspace root, install Core and DevTools with:
-
-```bash
-python -m pip install -e ./orbit-core -e ./orbit-devtools
-```
+Install Orbit Core and DevTools from the package sources configured for your application.
 
 ```python
 from pathlib import Path
@@ -42,8 +38,7 @@ size and modification time do not change.
 
 ## Status
 
-This package is alpha; its API is not stable and it is not yet a published release. It supports
-Python 3.11 through 3.14.
+This package is alpha and its API is not stable. It supports Python 3.11 through 3.14.
 
 ## Documentation
 
